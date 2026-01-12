@@ -1,0 +1,3 @@
+[submodule "waterfox"]
+	path = waterfox
+	url = https://github.com/Expresso24/aur.git
